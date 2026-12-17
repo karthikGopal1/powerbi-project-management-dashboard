@@ -91,8 +91,25 @@ The dashboard provides an interactive view of project management activities and 
 | README.md | Project Documentation |
 
 ## 🖥️ Dashboard Preview
+### 1. Executive Overview
 
-![excutive overview](c:\Users\acer\Documents\github\project_management_dashboard_powerbi\image\excutive overview.png)
+![Executive Overview](image/excutive%20overview.png)
+
+### 2. Budget & Cost Analysis
+
+![Budget and Cost Analysis](image/budget%20%26%20cost.png)
+
+### 3. Delivery & Schedule Analysis
+
+![Delivery and Schedule](image/delivery%20%26%20schedule.png)
+
+### 4. Resource & Timesheet Analysis
+
+![Resource and Timesheet](image/resource%20%26%20timesheet.png)
+
+### 5. Risk, Issue & Client Satisfaction
+
+![Risk and Client Satisfaction](image/risk%2Cissue%20%26%20client%20satisfaction.png)
 
 ## 📌 Conclusion
 
